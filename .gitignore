@@ -1,0 +1,8 @@
+# Driving data: contains your VIN and your routes/times. Do not commit it.
+sessions/
+*.csv
+*.log
+logger.out
+__pycache__/
+build/
+*.blend1
