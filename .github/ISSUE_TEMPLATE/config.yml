@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question / "will this work on my car?"
+    url: https://github.com/rault96/esp32-obd2-logger/discussions
+    about: Ask in Discussions so Issues stay focused on bugs and vehicle reports.

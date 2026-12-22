@@ -1,0 +1,33 @@
+name: Vehicle report
+description: Share how the logger works (or doesn't) on your car
+title: "[Vehicle] <year> <make> <model> <engine>"
+labels: ["vehicle-report"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks! This builds the compatibility list. **Do not paste your full VIN.**"
+  - type: input
+    id: vehicle
+    attributes: {label: "Vehicle", description: "Year, make, model, engine, transmission, market (e.g. 2007 Toyota FJ Cruiser 4.0 1GR-FE, automatic, US)"}
+    validations: {required: true}
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options: ["Works out of the box", "Works with changes (describe below)", "Sniffer sees traffic but ECU does not answer", "No traffic at all"]
+    validations: {required: true}
+  - type: input
+    id: bitrate
+    attributes: {label: "CAN bitrate that worked", placeholder: "500k"}
+  - type: textarea
+    id: pids
+    attributes:
+      label: Supported PIDs
+      description: "Paste the SUPPORTED lines from 02_probe (or the '# PIDS supported' line from 03_logger)"
+      render: text
+  - type: textarea
+    id: hardware
+    attributes: {label: "Hardware", description: "Board, transceiver module, termination resistor on/off"}
+  - type: textarea
+    id: notes
+    attributes: {label: "Changes or notes", description: "What you had to change, interesting findings, typical values"}

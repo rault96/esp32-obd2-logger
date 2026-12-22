@@ -245,13 +245,13 @@ blender -b --python enclosure/enclosure.py
 
 ## Contributing
 
-Tried it on another car? Open an issue or a PR with:
+Tried it on another car? Open a [vehicle report](https://github.com/rault96/esp32-obd2-logger/issues/new?template=vehicle_report.yml) with:
 
 - the make, model, year and engine
 - the supported-PID list
 - anything you had to change
 
-That way the list grows for everyone.
+That way the list grows for everyone. Before opening a PR, read [CONTRIBUTING.md](CONTRIBUTING.md): the read-only rule is not negotiable.
 
 ## License
 

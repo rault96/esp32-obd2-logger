@@ -1,0 +1,23 @@
+name: Bug report
+description: Something in the firmware, logger or enclosure doesn't work
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: "What happened", description: "What you expected and what you got instead"}
+    validations: {required: true}
+  - type: dropdown
+    id: part
+    attributes:
+      label: Component
+      options: ["01_sniffer", "02_probe", "03_logger firmware", "obd_logger.py", "enclosure", "docs"]
+    validations: {required: true}
+  - type: input
+    id: env
+    attributes: {label: "Environment", description: "Board, esp32 core version, OS, Python version", placeholder: "ESP32-S3-Zero, esp32:esp32 3.3.x, Ubuntu 24.04, Python 3.12"}
+  - type: input
+    id: vehicle
+    attributes: {label: "Vehicle", placeholder: "2007 Toyota FJ Cruiser 1GR-FE"}
+  - type: textarea
+    id: output
+    attributes: {label: "Serial / logger output", description: "Mask your VIN", render: text}
